@@ -1,6 +1,8 @@
 ## Breakdown of each function
 
-**`get_Stats()`**: This function fetches a JSON dataset from a specified URL, processes it, and returns a data frame with specific statistics. It removes some irrelevant columns, converts certain columns to numeric types, and performs date processing. The final dataframe includes player names, rookie status, jersey number, birthdate, height, weight, position, team name, and various gameplay statistics like games played, goals, assists, points, etc.
+**`get_Stats()`**: This function fetches a JSON dataset from a specified URL, processes it, and returns a data frame with specific statistics. It removes some irrelevant columns, converts certain columns to numeric types, and performs date processing. The final dataframe includes player names, rookie status, jersey number, birthdate, height, weight, position, team name, and various gameplay statistics like games played, goals, assists, points for players who have played more than nine (9) games.
+
+**`get_RawStats()`**: This function fetches a JSON dataset from a specified URL, processes it, and returns a data frame with specific statistics. It removes some irrelevant columns, converts certain columns to numeric types, and performs date processing. The final dataframe includes player names, rookie status, jersey number, birthdate, height, weight, position, team name, and various gameplay statistics like games played, goals, assists, points, etc.
 
 **`get_GoalieStats()`**: This function returns a dataframe that consists of the 2023-2024 goalie statistics. The dataframe consists of the common goalie stats.
 
